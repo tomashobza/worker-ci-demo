@@ -16,3 +16,6 @@ describe('handleRequest', () => {
     await expect(response.text()).resolves.toBe('Hello, Cloudflare!');
   });
 });
+
+import { it as failing, expect as e } from "vitest";
+failing("lean starter failure test", () => e(1).toBe(2));
